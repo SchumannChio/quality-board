@@ -836,13 +836,13 @@
         },
         {
           "id": "c4",
-          "desc": "卫生间材质污渍库",
+          "desc": "卫生间材质污渍库收集（第二次）",
           "std": "覆盖多数日常场景，区分污渍与损伤",
           "deadline": "2026-11-20",
           "claimDate": "2026-11-12",
-          "status": "doing",
+          "status": "done",
           "claimer": "张远勤",
-          "delivery": "更新版1已提交，鲍总复修中",
+          "delivery": "第二次收集已按节点完成（11/20 前），未超时",
           "note": "来源品质部群"
         },
         {
@@ -853,14 +853,14 @@
           "claimDate": "2026-11-23",
           "status": "done",
           "claimer": "李慧",
-          "delivery": "已按要求提交",
+          "delivery": "现场复核已按节点完成（12/04 前），未超时",
           "note": "鲍总征集，曹明珠协调"
         }
       ],
       "summary": {
         "total": 8,
-        "done": 2,
-        "doing": 6
+        "done": 3,
+        "doing": 5
       }
     }
   },
@@ -961,6 +961,6 @@
       ]
     }
   },
-  "lastUpdated": "2026-12-17T10:30:00+08:00",
+  "lastUpdated": "2026-12-17T16:10:00+08:00",
   "updatedBy": "Schumann"
 }

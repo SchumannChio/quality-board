@@ -1245,13 +1245,13 @@ const DEFAULT_DATA = {
         },
         {
           "id": "c4",
-          "desc": "卫生间材质污渍库",
+          "desc": "卫生间材质污渍库收集（第二次）",
           "std": "覆盖多数日常场景，区分污渍与损伤",
           "deadline": "2026-11-20",
           "claimDate": "2026-11-12",
-          "status": "doing",
+          "status": "done",
           "claimer": "张远勤",
-          "delivery": "更新版1已提交，鲍总复修中",
+          "delivery": "第二次收集已按节点完成（11/20 前），未超时",
           "note": "来源品质部群"
         },
         {
@@ -1262,14 +1262,14 @@ const DEFAULT_DATA = {
           "claimDate": "2026-11-23",
           "status": "done",
           "claimer": "李慧",
-          "delivery": "已按要求提交",
+          "delivery": "现场复核已按节点完成（12/04 前），未超时",
           "note": "鲍总征集，曹明珠协调"
         }
       ],
       "summary": {
         "total": 8,
-        "done": 2,
-        "doing": 6
+        "done": 3,
+        "doing": 5
       }
     }
   },
@@ -1370,7 +1370,7 @@ const DEFAULT_DATA = {
       ]
     }
   },
-  "lastUpdated": "2026-12-17T10:30:00+08:00",
+  "lastUpdated": "2026-12-17T16:10:00+08:00",
   "updatedBy": "Schumann"
 };
 
@@ -2018,7 +2018,7 @@ function renderMonthly(d) {
   if (all.length) {
     html += `<div class="stitle"><h2>任务认领</h2>${isAdminMode ? `<button class="btn-export" onclick="openModal()" style="font-size:12px;padding:4px 12px">+ 新增</button>` : ''}</div>`;
     all.forEach(c => {
-      const od = c.deadline && new Date(c.deadline) < new Date();
+      const od = c.deadline && new Date(c.deadline) < new Date() && c.status !== 'done';
       html += `<div class="card"><div class="card-body" style="padding:12px 16px">
         <div style="font-size:13px;font-weight:500">${c.desc}</div>
         <div style="font-size:11px;color:var(--text-sec);margin-top:3px">
