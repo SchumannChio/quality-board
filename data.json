@@ -1,5 +1,5 @@
 {
-  "currentMonth": "2026-10",
+  "currentMonth": "2026-11",
   "ogsmt": [
     {
       "id": "big1",
@@ -755,6 +755,113 @@
         "done": 0,
         "doing": 0
       }
+    },
+    "2026-11": {
+      "label": "11月",
+      "updateTime": "2026-12-17",
+      "works": [
+        {
+          "category": "新产品/技术/方法测试",
+          "catKey": "tech",
+          "items": [
+            {
+              "desc": "行政推荐产品对比测试收口：收到16份报告，已完成第一期第一轮评审，全部退回提交人补充完善（节点：2026.12.30）",
+              "result": "16份＝清单内12份＋余晓红自安排4份；未按模板提交者顺延第二期",
+              "status": "doing",
+              "person": "余XH/张YQ/李H",
+              "time": "11月",
+              "ref": "a8/a9",
+              "note": "来源品质部群"
+            }
+          ]
+        },
+        {
+          "category": "协助配合",
+          "catKey": "assist",
+          "items": [
+            {
+              "desc": "宝地广场材质/污渍辨识汇总表完善并提交",
+              "result": "修订版＋差异说明沉淀，确立「污渍vs损伤」判定边界",
+              "status": "done",
+              "person": "张YQ",
+              "time": "11月",
+              "ref": "配合",
+              "note": "来源品质部群"
+            },
+            {
+              "desc": "宝地广场常见污渍处理方法收集与现场复核",
+              "result": "更新版1已交付；复核时间待协调〔待确认〕",
+              "status": "doing",
+              "person": "李H",
+              "time": "11月",
+              "ref": "配合",
+              "note": "来源品质部群"
+            }
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "id": "c1",
+          "desc": "清洁产品对比测试第二轮",
+          "std": "按模板提交并评审通过",
+          "deadline": "2026-11-20",
+          "claimDate": "2026-10-10",
+          "status": "doing",
+          "claimer": "李慧4项（其中2项11/23判停）；张远勤8项",
+          "delivery": "16份已归档，第一期评审启动",
+          "note": "行政部任杰供样；来源品质部群"
+        },
+        {
+          "id": "c2",
+          "desc": "新产品测试持续跟进",
+          "std": "每月反馈1次",
+          "deadline": "2026-12-31",
+          "claimDate": "2026-06-01",
+          "status": "doing",
+          "claimer": "余XH",
+          "delivery": "11/6新增4份双项对比报告",
+          "note": "待反馈（1次/月）"
+        },
+        {
+          "id": "c3",
+          "desc": "金鹰工具的测试与推广",
+          "std": "找到工具并推广落地",
+          "deadline": "2026-12-31",
+          "claimDate": "2026-04-21",
+          "status": "doing",
+          "claimer": "余XH",
+          "delivery": "11月无新增反馈",
+          "note": "待反馈（1次/月）"
+        },
+        {
+          "id": "c4",
+          "desc": "卫生间材质污渍库",
+          "std": "覆盖多数日常场景，区分污渍与损伤",
+          "deadline": "2026-11-20",
+          "claimDate": "2026-11-12",
+          "status": "doing",
+          "claimer": "张远勤",
+          "delivery": "更新版1已提交，鲍总复修中",
+          "note": "来源品质部群"
+        },
+        {
+          "id": "c5",
+          "desc": "宝地广场污渍清洁方式现场复核",
+          "std": "对接后现场复核约半小时",
+          "deadline": "2026-12-04",
+          "claimDate": "2026-11-23",
+          "status": "done",
+          "claimer": "李慧",
+          "delivery": "已按要求提交",
+          "note": "鲍总征集，曹明珠协调"
+        }
+      ],
+      "summary": {
+        "total": 8,
+        "done": 2,
+        "doing": 6
+      }
     }
   },
   "bonus": {
@@ -854,6 +961,6 @@
       ]
     }
   },
-  "lastUpdated": "2026-11-20T15:20:00+08:00",
+  "lastUpdated": "2026-12-17T10:30:00+08:00",
   "updatedBy": "Schumann"
 }
